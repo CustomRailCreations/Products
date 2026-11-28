@@ -65,7 +65,7 @@ their licenses ask:
 - "Train passing grade crossing" by GaryEdstrom, freesound.org, CC BY 4.0 (shortened)
 - "Safety relief valve" by tosha73, freesound.org, CC BY 4.0 (shortened)
 
-Every other default sound is a CC0 or public domain recording that asks for no credit.
+Every other default sound is a CC0 or public domain recording, or our own recording, and asks for no credit.
 
 **Animation sound effects:**
 
