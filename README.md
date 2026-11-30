@@ -61,4 +61,4 @@ slideshows, and you set it up and change its pictures from the **Pixel Xpress** 
 Email **customrailcreations@gmail.com**. Please include your phone type (iPhone or Android) and
 what the display shows. Press **Y** on the display to see its version and IP address.
 
-[Support](SUPPORT.md) · [Privacy policy](PRIVACY.md) · [Shop](https://customrailcreations.etsy.com)
+[Support](SUPPORT.md) · [Privacy policy](https://customrailcreations.com/pages/pixel-xpress-app-privacy) · [Shop](https://customrailcreations.etsy.com)
