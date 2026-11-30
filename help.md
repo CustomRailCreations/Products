@@ -54,6 +54,27 @@ slideshows, and you set it up and change its pictures from the **Pixel Xpress** 
 
 ---
 
+## Sound credits
+
+The sounds that come on a train car's microSD card are real recordings. These recordings ask for credit, worded as
+their licenses ask:
+
+- "Fast Freight Train Clickety Clack Over Track Joint" by WeenyBeany, freesound.org, CC BY 4.0 (shortened)
+- "Rail Cars Slam Hard and Couple Together Air Released" by WeenyBeany, freesound.org, CC BY 4.0 (shortened)
+- "Diesel engine train starting and moving from platform" by arundasstp, freesound.org, CC BY 4.0 (shortened)
+- "Train passing grade crossing" by GaryEdstrom, freesound.org, CC BY 4.0 (shortened)
+- "Safety relief valve" by tosha73, freesound.org, CC BY 4.0 (shortened)
+
+Every other default sound is a CC0 or public domain recording, or our own recording, and asks for no credit.
+
+**Animation sound effects:**
+
+- Launch recordings courtesy of NASA. NASA does not endorse this product.
+
+The same list is in the Pixel Xpress app: **Settings**, **Sound credits** (under the app's version).
+
+---
+
 ## Downloads
 
 - **Pixel Xpress app:** search for "Pixel Xpress" in the App Store (iPhone) or Google Play (Android).
