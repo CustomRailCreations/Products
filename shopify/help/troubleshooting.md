@@ -4,13 +4,13 @@
 
 ## The display doesn't appear when I scan
 
-- Make sure the display is powered and **Bluetooth is on** in your phone.
-- Allow the Pixel Xpress app to use Bluetooth (and on iPhone, local network access) in your
-  phone's settings.
+- Make sure the display is powered and **Bluetooth is on** in your iPhone or iPad.
+- Allow the Pixel Xpress app to use Bluetooth and local network access in your iPhone's or
+  iPad's settings.
 - Displays you've already added aren't listed again; they're on the main screen.
 - A display that's already on Wi-Fi can still be found. If it isn't, hold **Y for 5 seconds** on
   the display to put it back into setup mode, then scan again.
-- Move the phone closer to the display.
+- Move the iPhone or iPad closer to the display.
 
 ## The display won't join my Wi-Fi
 
@@ -24,7 +24,7 @@
 
 - Check the display is powered. Press **Y** on it: the info screen shows its IP address, or
   "not connected".
-- Make sure your **phone is on the same Wi-Fi** as the display (not mobile data or a guest network).
+- Make sure your **iPhone or iPad is on the same Wi-Fi** as the display (not mobile data or a guest network).
 - After a power cut, give the display a minute or two: it keeps retrying your Wi-Fi until your
   router is back.
 - If the display has been off Wi-Fi for 5 minutes, it restarts and tries again by itself.
@@ -58,6 +58,6 @@ The display always goes back to working software by itself.
 ## Still need help?
 
 Email **[support@customrailcreations.com](mailto:support@customrailcreations.com)** with:
-- your phone (iPhone or Android) and the Pixel Xpress app version
+- your device (iPhone, iPad, Mac or Windows PC) and the Pixel Xpress app version
 - what the display shows. Press **Y** for its info screen and include the version and IP lines
 - what you tried
