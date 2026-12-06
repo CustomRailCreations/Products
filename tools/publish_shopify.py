@@ -15,6 +15,7 @@ import json, os, re, sys
 from datetime import date
 
 import markdown
+from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://customrailcreations.com"
@@ -92,6 +93,35 @@ UPDATE = """mutation($id: ID!, $page: PageUpdateInput!) { pageUpdate(id: $id, pa
     page { id handle } userErrors { field message } } }"""
 
 
+class _Tokens(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.out = []
+
+    def handle_starttag(self, tag, attrs):
+        self.out.append(("<", tag, tuple(sorted(attrs))))
+
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
+
+    def handle_endtag(self, tag):
+        self.out.append(("/", tag))
+
+    def handle_data(self, data):
+        data = " ".join(data.split())
+        if data:
+            self.out.append(("t", data))
+
+
+def same_html(a, b):
+    """Shopify re-serializes page HTML (<hr /> -> <hr>, line breaks inside <li>), so compare tags,
+    attributes and text with whitespace collapsed rather than the raw strings."""
+    ta, tb = _Tokens(), _Tokens()
+    ta.feed(a or "")
+    tb.feed(b or "")
+    return ta.out == tb.out
+
+
 def get_page(s, handle):
     nodes = s.q(GET, q=f"handle:{handle}")["pages"]["nodes"]
     return next((n for n in nodes if n["handle"] == handle), None)
@@ -115,7 +145,7 @@ def main():
     for src, handle in PAGES.items():
         title, body, _ = rendered[src]
         old = existing[handle]
-        if old and old["body"] == body and old["title"] == title and old["isPublished"]:
+        if old and same_html(old["body"], body) and old["title"] == title and old["isPublished"]:
             print(f"same     {page_url(handle)}")
             continue
         action = "update" if old else "create"
@@ -132,7 +162,7 @@ def main():
             failed = True
             continue
         back = get_page(s, handle)
-        if not back or back["body"] != body or back["title"] != title or not back["isPublished"]:
+        if not back or not same_html(back["body"], body) or back["title"] != title or not back["isPublished"]:
             print("  VERIFY FAILED: the page read back differs from what was sent")
             failed = True
         else:

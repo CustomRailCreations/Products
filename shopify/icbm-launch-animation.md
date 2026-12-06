@@ -19,7 +19,7 @@ The animation is sold only in the app, not on this website.
 
 ## Details
 
-| | |
+| Item | Details |
 |---|---|
 | Format | Animation, bought and installed in the Pixel Xpress app |
 | Length | About 3½ minutes per loop |
