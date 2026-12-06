@@ -1,6 +1,6 @@
 # Display buttons
 
-[← All guides](../README.md)
+[← All guides](pixel-xpress-help.md)
 
 The display has four buttons beside the screen, labeled **A**, **B**, **X** and **Y**.
 

@@ -2,3 +2,8 @@
 title: Pixel Xpress Help
 description: Set up, use, update and repair your Pixel Xpress display
 theme: jekyll-theme-cayman
+
+# Page text published to Shopify by tools/publish_shopify.py; not part of this site.
+exclude:
+  - shopify
+  - tools

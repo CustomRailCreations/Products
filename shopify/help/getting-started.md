@@ -1,6 +1,6 @@
 # Getting started
 
-[← All guides](../README.md)
+[← All guides](pixel-xpress-help.md)
 
 ## What you need
 

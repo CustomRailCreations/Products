@@ -1,64 +1,31 @@
-# Pixel Xpress Help
+# Custom Rail Creations Products
 
-Pixel Xpress is a small color display for model trains and layouts. It shows your own pictures and
-slideshows, and you set it up and change its pictures from the **Pixel Xpress** phone app.
+**Pixel Xpress help:** https://customrailcreations.com/pages/pixel-xpress-help
 
-**Website version of this help:** https://customrailcreations.github.io/PixelXpressDocumentation/
+The help pages are shown on our website, customrailcreations.com. Their text is kept and reviewed here:
 
----
+- `shopify/help/`: the Pixel Xpress help center and guides
+- `shopify/icbm-launch-animation.md`: the ICBM Launch Animation page
 
-## Start here
+Change a page by pull request. After it is merged, `python3 tools/publish_shopify.py` shows what would change
+(dry run) and `python3 tools/publish_shopify.py --apply` publishes it to Shopify. The script reads the store
+credentials from the macOS Keychain at run time; none are kept in this repository.
 
-1. **[Getting started](docs/getting-started.md)**: set up a new display with the phone app (5 minutes).
-2. **[Using the mobile app](docs/mobile-app.md)**: upload pictures, make slideshows, manage displays.
-3. **[Display buttons](docs/display-buttons.md)**: what the A, B, X and Y buttons do.
-4. **[Powering your car](docs/power.md)**: track voltage range, USB power, and never using both at once.
-
----
-
-## What do you need help with?
-
-### Setting up and using
-- **[Getting started](docs/getting-started.md)**: what you need, adding your first display, adding more.
-- **[Using the mobile app](docs/mobile-app.md)**: main screen, status icons, uploading pictures and
-  slideshows, rebooting or removing a display, changing Wi-Fi.
-- **[Display buttons](docs/display-buttons.md)**: next/previous picture, pause, info screen, reset Wi-Fi,
-  safe mode.
-- **[Powering your car](docs/power.md)**: track voltage (8-22 V AC, best 10-22 V), USB adapters, low
-  throttle and dirty track, never track power and USB at the same time.
-
-### Updating
-- **[Updating the device software over Wi-Fi](docs/update-over-wifi.md)**: install new software on your
-  PixelXpress from your phone. No cable needed.
-
-### Fixing problems
-- **[Troubleshooting](docs/troubleshooting.md)**: display not found, won't join Wi-Fi, shows as
-  offline, upload problems, blank screen.
-- **[Repairing a display with the Pixel Xpress Flasher](docs/repair-with-flasher.md)**: reinstall the
-  software on a display that won't start, using a Windows PC or Mac and a USB cable.
-
----
-
-## Quick answers
-
-| Question | Answer |
+| Source | Page |
 |---|---|
-| Which Wi-Fi does it need? | A **2.4 GHz** network (most home routers have one). 5 GHz-only networks don't work. |
-| How many pictures? | Up to **7** per slideshow. |
-| Display won't start? | Unplug it for 10 seconds. Still stuck? Use the [Pixel Xpress Flasher](docs/repair-with-flasher.md); your pictures and Wi-Fi settings are kept. |
-| Moving the display to a new Wi-Fi? | Hold **Y** on the display for 5 seconds, then add it again in the app. [Details](docs/mobile-app.md#change-wi-fi-details) |
+| `shopify/help/pixel-xpress-help.md` | https://customrailcreations.com/pages/pixel-xpress-help |
+| `shopify/help/getting-started.md` | https://customrailcreations.com/pages/pixel-xpress-help-getting-started |
+| `shopify/help/mobile-app.md` | https://customrailcreations.com/pages/pixel-xpress-help-mobile-app |
+| `shopify/help/display-buttons.md` | https://customrailcreations.com/pages/pixel-xpress-help-display-buttons |
+| `shopify/help/power.md` | https://customrailcreations.com/pages/pixel-xpress-help-power |
+| `shopify/help/update-over-wifi.md` | https://customrailcreations.com/pages/pixel-xpress-help-update-over-wifi |
+| `shopify/help/troubleshooting.md` | https://customrailcreations.com/pages/pixel-xpress-help-troubleshooting |
+| `shopify/help/repair-with-flasher.md` | https://customrailcreations.com/pages/pixel-xpress-help-repair-with-flasher |
+| `shopify/icbm-launch-animation.md` | https://customrailcreations.com/pages/icbm-launch-animation |
 
----
+The GitHub Pages site (https://customrailcreations.github.io/Products/) keeps the product overview, and its old
+help and product page addresses now point to the pages above, so links in apps already installed keep working.
+App releases and the Pixel Xpress Flasher are on the [Releases page](https://github.com/CustomRailCreations/Products/releases).
 
-## Downloads
-
-- **Pixel Xpress app:** search for "Pixel Xpress" in the App Store (iPhone) or Google Play (Android).
-- **Pixel Xpress Flasher** (repair tool for Windows and Mac): on the
-  **[Releases page](https://github.com/customrailcreations/PixelXpressDocumentation/releases)**.
-
-## Contact
-
-Email **customrailcreations@gmail.com**. Please include your phone type (iPhone or Android) and
-what the display shows. Press **Y** on the display to see its version and IP address.
-
-[Support](SUPPORT.md) · [Privacy policy](https://customrailcreations.com/pages/pixel-xpress-app-privacy) · [Shop](https://customrailcreations.com)
+Support: [support@customrailcreations.com](mailto:support@customrailcreations.com) ·
+[Privacy policy](https://customrailcreations.com/pages/pixel-xpress-app-privacy) · [Shop](https://customrailcreations.com)

@@ -1,6 +1,6 @@
 # Updating the device software over Wi-Fi
 
-[← All guides](../README.md)
+[← All guides](pixel-xpress-help.md)
 
 New versions of the Pixel Xpress phone app can include newer software for your displays. Your
 phone installs it over Wi-Fi; no cable or computer is needed.

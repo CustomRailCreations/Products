@@ -1,6 +1,6 @@
 # Repairing a display with the Pixel Xpress Flasher
 
-[← All guides](../README.md)
+[← All guides](pixel-xpress-help.md)
 
 Use this if your display won't start, keeps restarting, shows a blank screen, or support asks you
 to reinstall its software. The **Pixel Xpress Flasher** is a free program for **Windows** and
@@ -13,7 +13,7 @@ to reinstall its software. The **Pixel Xpress Flasher** is a free program for **
 - A Windows 10/11 PC or a Mac with macOS 14 (Sonoma) or newer
 - A **USB data cable** for the display. Some cables only charge; if the display isn't found, try
   another cable.
-- The Pixel Xpress Flasher, from the **[Releases page](https://github.com/customrailcreations/PixelXpressDocumentation/releases)**:
+- The Pixel Xpress Flasher, from the **[Releases page](https://github.com/CustomRailCreations/Products/releases)**:
   - Windows: `PixelXpressFlasher-Setup-<version>.exe`
   - Mac with Apple chip (M1 or newer): `PixelXpressFlasher-<version>-macos-arm64.dmg`
   - Mac with Intel chip: `PixelXpressFlasher-<version>-macos-x86_64.dmg`
