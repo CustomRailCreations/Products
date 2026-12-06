@@ -2,15 +2,15 @@
 
 [← All guides](pixel-xpress-help.md)
 
-New versions of the Pixel Xpress phone app can include newer software for your displays. Your
-phone installs it over Wi-Fi; no cable or computer is needed.
+New versions of the Pixel Xpress iPhone/iPad app can include newer software for your displays. The
+app installs it over Wi-Fi; no cable or computer is needed.
 
 ## Install an update
 
-1. Update the **Pixel Xpress** app from the App Store or Google Play.
+1. Update the **Pixel Xpress** app from the App Store.
 2. Open the app. Displays that can be updated show **Update available** on the main screen.
 3. Tap the display, then **Update Software**.
-4. Keep the phone on the same Wi-Fi and leave the display powered. The app sends the update, and
+4. Keep the iPhone or iPad on the same Wi-Fi and leave the display powered. The app sends the update, and
    the display restarts once or twice. This takes about a minute.
 5. When it's done, the app shows **Display updated** and the new version number.
 
@@ -27,12 +27,12 @@ software by itself**, and the app tells you. Nothing is lost, and the display ke
 | *This display already has this version or newer* | Nothing; it's up to date |
 | *…needs new firmware before it can be updated over Wi-Fi* | Update it once with the [Pixel Xpress Flasher](repair-with-flasher.md) on a computer; after that, Wi-Fi updates work |
 | *…didn't work on this display before…* | The display already tried this version and went back. Contact support |
-| *The display rejected the update file* | Update the phone app and try again; contact support if it continues |
+| *The display rejected the update file* | Update the app and try again; contact support if it continues |
 | *The update didn't finish* | Check the display is on and in Wi-Fi range, then try again |
 
 ## Wi-Fi updates or the Flasher?
 
-- **Wi-Fi updates (phone app):** for normal updates. Quick and easy.
+- **Wi-Fi updates (iPhone/iPad app):** for normal updates. Quick and easy.
 - **[Pixel Xpress Flasher](repair-with-flasher.md) (computer + USB cable):** when the display won't
   start, or when support asks you to reinstall its software. It installs all of the display's
   software in one go.

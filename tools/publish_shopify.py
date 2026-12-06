@@ -31,10 +31,12 @@ PAGES = {
     "help/update-over-wifi.md": "pixel-xpress-help-update-over-wifi",
     "help/troubleshooting.md": "pixel-xpress-help-troubleshooting",
     "help/repair-with-flasher.md": "pixel-xpress-help-repair-with-flasher",
-    "icbm-launch-animation.md": "icbm-launch-animation",
 }
-# Shopify pages this script must never create or change (owned elsewhere).
-PROTECTED = {"pixel-xpress", "pixel-xpress-usb", "pixel-xpress-app-privacy"}
+# Shopify pages this script must never create or change: owned elsewhere, or retired.
+# icbm-launch-animation was retired 2026-12-06 (D233): the page is unpublished (kept, not deleted) and a
+# URL redirect sends /pages/icbm-launch-animation to the help center. Animations are bought only in the
+# app's Animation shop through Apple (requirement APP-92), so a web page with nothing to buy confused buyers.
+PROTECTED = {"pixel-xpress", "pixel-xpress-usb", "pixel-xpress-app-privacy", "icbm-launch-animation"}
 
 LINK = re.compile(r'href="([^"#:]+\.md)(#[^"]*)?"')
 

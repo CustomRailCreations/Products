@@ -1,16 +1,17 @@
 # Pixel Xpress Help
 
 Pixel Xpress is a small color display for model trains and layouts. It shows your own pictures and
-slideshows, and you set it up and change its pictures from the **Pixel Xpress** phone app.
+slideshows, and you set it up and change its pictures from the **Pixel Xpress** app on iPhone or iPad
+(the desktop app on a Mac or Windows PC works too).
 
 ---
 
 ## Start here
 
-1. **[Getting started](getting-started.md)**: set up a new display with the phone app (5 minutes).
-2. **[Using the mobile app](mobile-app.md)**: upload pictures, make slideshows, manage displays.
+1. **[Getting started](getting-started.md)**: set up a new display with the iPhone/iPad app (5 minutes).
+2. **[Using the iPhone and iPad app](mobile-app.md)**: upload pictures, make slideshows, manage displays.
 3. **[Display buttons](display-buttons.md)**: what the A, B, X and Y buttons do.
-4. **[Powering your car](power.md)**: track voltage range, USB power, and never using both at once.
+4. **[Powering your train car](power.md)**: track voltage range, USB power, and never using both at once.
 
 ---
 
@@ -18,16 +19,16 @@ slideshows, and you set it up and change its pictures from the **Pixel Xpress** 
 
 ### Setting up and using
 - **[Getting started](getting-started.md)**: what you need, adding your first display, adding more.
-- **[Using the mobile app](mobile-app.md)**: main screen, status icons, uploading pictures and
+- **[Using the iPhone and iPad app](mobile-app.md)**: main screen, status icons, uploading pictures and
   slideshows, rebooting or removing a display, changing Wi-Fi.
 - **[Display buttons](display-buttons.md)**: next/previous picture, pause, info screen, reset Wi-Fi,
   safe mode.
-- **[Powering your car](power.md)**: track voltage (8-22 V AC, best 10-22 V), USB adapters, low
+- **[Powering your train car](power.md)**: track voltage (8-22 V AC, best 10-22 V), USB adapters, low
   throttle and dirty track, never track power and USB at the same time.
 
 ### Updating
 - **[Updating the device software over Wi-Fi](update-over-wifi.md)**: install new software on your
-  PixelXpress from your phone. No cable needed.
+  Pixel Xpress from the iPhone/iPad app. No cable needed.
 
 ### Fixing problems
 - **[Troubleshooting](troubleshooting.md)**: display not found, won't join Wi-Fi, shows as
@@ -71,13 +72,15 @@ The same list is in the Pixel Xpress app: **Settings**, **Sound credits** (under
 
 ## Downloads
 
-- **Pixel Xpress app:** search for "Pixel Xpress" in the App Store (iPhone) or Google Play (Android).
+- **Pixel Xpress app for iPhone and iPad:** search for "Pixel Xpress" in the App Store.
+- **Pixel Xpress desktop app for Mac and Windows:** on the
+  **[Releases page](https://github.com/CustomRailCreations/Products/releases)**.
 - **Pixel Xpress Flasher** (repair tool for Windows and Mac): on the
   **[Releases page](https://github.com/CustomRailCreations/Products/releases)**.
 
 ## Contact
 
-Email **[support@customrailcreations.com](mailto:support@customrailcreations.com)**. Please include your phone type (iPhone or Android) and
+Email **[support@customrailcreations.com](mailto:support@customrailcreations.com)**. Please include your device (iPhone, iPad, Mac or Windows PC) and
 what the display shows. Press **Y** on the display to see its version and IP address.
 
 [Privacy policy](https://customrailcreations.com/pages/pixel-xpress-app-privacy) · [Shop](https://customrailcreations.com)

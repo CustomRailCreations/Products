@@ -6,16 +6,16 @@
 
 - Your Pixel Xpress display
 - Power for the display: a USB cable and USB power adapter, or track power if your display is
-  built into a powered car. See [Powering your car](power.md) for the track voltage range and USB
+  built into a track powered train car. See [Powering your train car](power.md) for the track voltage range and USB
   adapter size. **Never use track power and USB at the same time.**
-- A phone with the **Pixel Xpress** app and **Bluetooth turned on**
+- An iPhone or iPad with the **Pixel Xpress** app and **Bluetooth turned on**
 - Your home **Wi-Fi name and password**. The display needs a **2.4 GHz** network; it can't join
   5 GHz-only networks.
 
 ## Set up your first display
 
 1. **Power the display.** After a few seconds it shows the Pixel Xpress logo.
-2. **Open the Pixel Xpress app** on your phone and allow Bluetooth and local network access when
+2. **Open the Pixel Xpress app** on your iPhone or iPad and allow Bluetooth and local network access when
    asked. The app uses these to find and talk to your display.
 3. Tap **Scan Devices**.
 4. The first time, the app asks for your Wi-Fi details (**Initial Wi-Fi Setup**). Enter the

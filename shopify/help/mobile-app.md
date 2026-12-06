@@ -1,4 +1,4 @@
-# Using the mobile app
+# Using the iPhone and iPad app
 
 [← All guides](pixel-xpress-help.md)
 
