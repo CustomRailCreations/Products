@@ -1,6 +1,6 @@
 # Using the mobile app
 
-[← All guides](../README.md)
+[← All guides](pixel-xpress-help.md)
 
 ## Main screen
 

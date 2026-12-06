@@ -1,7 +1,9 @@
-# Pixel Xpress App Troubleshooting
+# Pixel Xpress Support
 
-Most problems can be solved with the [Troubleshooting guide](docs/troubleshooting.md). For a display
-that won't start, see [Repairing a display with the Pixel Xpress Flasher](docs/repair-with-flasher.md).
+Most problems can be solved with the
+[Troubleshooting guide](https://customrailcreations.com/pages/pixel-xpress-help-troubleshooting). For a display
+that won't start, see
+[Repairing a display with the Pixel Xpress Flasher](https://customrailcreations.com/pages/pixel-xpress-help-repair-with-flasher).
 
-If you run into issues with the Pixel Xpress App or Boxcar Display, please contact us via email at:
-customrailcreations@gmail.com
+If you run into issues with the Pixel Xpress app or train car display, email us at
+[support@customrailcreations.com](mailto:support@customrailcreations.com).

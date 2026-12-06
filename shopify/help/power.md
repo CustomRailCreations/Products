@@ -1,6 +1,6 @@
 # Powering your car
 
-[← All guides](../README.md)
+[← All guides](pixel-xpress-help.md)
 
 A Pixel Xpress car runs from **track power** or from a **USB power adapter**, never both at the
 same time.

@@ -1,6 +1,6 @@
 # Troubleshooting
 
-[← All guides](../README.md)
+[← All guides](pixel-xpress-help.md)
 
 ## The display doesn't appear when I scan
 
@@ -57,7 +57,7 @@ The display always goes back to working software by itself.
 
 ## Still need help?
 
-Email **customrailcreations@gmail.com** with:
+Email **[support@customrailcreations.com](mailto:support@customrailcreations.com)** with:
 - your phone (iPhone or Android) and the Pixel Xpress app version
 - what the display shows. Press **Y** for its info screen and include the version and IP lines
 - what you tried
